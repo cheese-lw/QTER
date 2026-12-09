@@ -1,0 +1,13 @@
+path: models\rf_yolo_v2\dataset_v2
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: voltage_source
+  1: inductor
+  2: capacitor
+  3: port
+  4: resistor
+  5: ground
+  6: current_source
+notes: RF YOLO v2 pilot dataset with fixed 7-class order.

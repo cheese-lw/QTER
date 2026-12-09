@@ -1,0 +1,153 @@
+{
+  "failure_flag": false,
+  "source_root": "D:\\keti\\shujubiaozhu",
+  "output_root": "models\\rf_yolo_v2\\dataset_v2",
+  "final_class_order": [
+    "voltage_source",
+    "inductor",
+    "capacitor",
+    "port",
+    "resistor",
+    "ground",
+    "current_source"
+  ],
+  "class_order_verification": {
+    "final_class_order_txt": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "predefined_classes_txt": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "classes_txt": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "data_yaml_names": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "label_map_target_classes": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "yolo_inference_class_names_expected": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "source_predefined_classes_txt": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "ground",
+      "current_source"
+    ],
+    "source_classes_txt": [
+      "inductor",
+      "capacitor",
+      "voltage_source",
+      "resistor",
+      "port"
+    ],
+    "all_consistent": true
+  },
+  "class_counts": {
+    "voltage_source": 58,
+    "inductor": 88,
+    "capacitor": 81,
+    "port": 24,
+    "resistor": 118,
+    "ground": 1,
+    "current_source": 25
+  },
+  "record_count": 68,
+  "usable_record_count": 68,
+  "missing_image_count": 0,
+  "split_counts": {
+    "train": 57,
+    "val": 6,
+    "test": 5
+  },
+  "test_selection": {
+    "seed": 42,
+    "test_count": 5,
+    "required_classes": [
+      "voltage_source",
+      "inductor",
+      "capacitor",
+      "port",
+      "resistor",
+      "current_source"
+    ],
+    "optional_too_few_classes": [
+      "ground"
+    ],
+    "image_counts_by_class": {
+      "voltage_source": 50,
+      "inductor": 65,
+      "capacitor": 60,
+      "port": 13,
+      "resistor": 60,
+      "ground": 1,
+      "current_source": 22
+    },
+    "test_coverage_by_class": {
+      "voltage_source": 5,
+      "inductor": 5,
+      "capacitor": 4,
+      "port": 1,
+      "resistor": 4,
+      "ground": 1,
+      "current_source": 1
+    },
+    "missing_required_classes_after_repair": [],
+    "test_image_ids": [
+      "test500__d1_311_png.rf.e473ffafd88770d00509216c2948d293",
+      "test500__d1_autockt_-105_png.rf.159beacf133044aebc1fe4212a0730c5",
+      "test500__d1_autockt_-203_png.rf.c30f0497d95971da301806297d05511b",
+      "test500__d1_autockt_-228_png.rf.b712dc9c04789754d22912cbe704b562",
+      "test500__d1_autockt_-429_png.rf.7490f717c52245bfc3bded7389e73ffa"
+    ]
+  },
+  "copy_files": true,
+  "error_count": 0,
+  "errors": [],
+  "warnings": [
+    "source classes.txt does not match final class order; predefined_classes.txt is used as authoritative",
+    "class ground has only 1 image(s); test coverage is not forced"
+  ],
+  "note": "YOLO v2 is a detector variant; do not replace the default detector until structure evaluation proves connectivity does not regress."
+}

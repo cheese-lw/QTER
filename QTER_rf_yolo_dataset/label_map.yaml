@@ -1,0 +1,32 @@
+strict_class_order: true
+target_classes:
+- voltage_source
+- inductor
+- capacitor
+- port
+- resistor
+- ground
+- current_source
+class_names:
+  0: voltage_source
+  1: inductor
+  2: capacitor
+  3: port
+  4: resistor
+  5: ground
+  6: current_source
+aliases:
+  voltage_source: voltage_source
+  inductor: inductor
+  capacitor: capacitor
+  port: port
+  resistor: resistor
+  ground: ground
+  current_source: current_source
+  voltage: voltage_source
+  dc: voltage_source
+  ac: voltage_source
+  current: current_source
+  gnd: ground
+  term: port
+  terminal: port
