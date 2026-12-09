@@ -1,0 +1,79 @@
+{
+  "image_id": "test500__d1_351_png.rf.b46c07a9f8d3f85297fe8cf1285715f8",
+  "image_path": "test500__d1_351_png.rf.b46c07a9f8d3f85297fe8cf1285715f8.jpg",
+  "components_file": "test500__d1_351_png.rf.b46c07a9f8d3f85297fe8cf1285715f8.json",
+  "nodes_file": "test500__d1_351_png.rf.b46c07a9f8d3f85297fe8cf1285715f8.json",
+  "edges_file": "test500__d1_351_png.rf.b46c07a9f8d3f85297fe8cf1285715f8.json",
+  "texts_file": "test500__d1_351_png.rf.b46c07a9f8d3f85297fe8cf1285715f8.json",
+  "topology_mode": "candidate",
+  "candidate_net_bridge_edges": [
+    {
+      "candidate_bridge_id": "BECAND_0001",
+      "source_id": "WNET_0001",
+      "target_id": "WNET_0004",
+      "relation_type": "candidate_net_bridge",
+      "evidence_source": "rf_ladder_gap_bridge",
+      "horizontal_gap": 0.0,
+      "vertical_gap": 0.0,
+      "confidence": 0.55,
+      "is_formal_edge": false,
+      "warning": "Heuristic bridge between nearby candidate wire nets; use only as uncertain visual evidence."
+    },
+    {
+      "candidate_bridge_id": "BECAND_0002",
+      "source_id": "WNET_0003",
+      "target_id": "WNET_0006",
+      "relation_type": "candidate_net_bridge",
+      "evidence_source": "rf_ladder_gap_bridge",
+      "horizontal_gap": 0.0,
+      "vertical_gap": 0.0,
+      "confidence": 0.55,
+      "is_formal_edge": false,
+      "warning": "Heuristic bridge between nearby candidate wire nets; use only as uncertain visual evidence."
+    }
+  ],
+  "summary": {
+    "num_components": 5,
+    "num_nodes": 12,
+    "num_edges": 8,
+    "num_texts": 0,
+    "num_connective_nodes": 6,
+    "num_visual_points": 6,
+    "num_edges_before_merge": 8,
+    "num_edges_after_merge": 8,
+    "num_duplicate_edges_merged": 0,
+    "num_terminal_edges_pruned": 0,
+    "num_terminal_fallback_edges_added": 0,
+    "bad_edge_refs": 0,
+    "table_status_counts": {
+      "components_candidate": 5,
+      "components_formal": 0,
+      "texts_candidate": 0
+    },
+    "reliability_counts": {
+      "wnet_high_confidence": 2,
+      "wnet_low_confidence": 4,
+      "wnet_with_warning": 4,
+      "edge_high_confidence": 5,
+      "edge_low_confidence": 3,
+      "edge_with_warning": 3
+    },
+    "source_frontend": "candidate_structure_tables",
+    "topology_mode": "candidate",
+    "candidate_net_bridge_edge_count": 2,
+    "raw_size": {
+      "width": 368,
+      "height": 384
+    }
+  },
+  "warnings": [
+    "YOLO detections are visual candidates until terminal assignment and graph tracing validate formal topology.",
+    "Orientation-sensitive terminal templates require a Netlistify-style 8-class orientation model.",
+    "These are visual hints from enhancement metadata, not formal nodes or edges.",
+    "Downstream edge builders must mark any graph built from these hints as candidate_edges.",
+    "Candidate edges are visual hypotheses only and must not be treated as formal edges.",
+    "Wire candidates currently come from OpenCV/Hough enhancement fallback; grouping and pin assignment use project-local Netlistify adaptations.",
+    "Formal edges.json remains authoritative for topology checks.",
+    "structure_tables terminal-distance fallback is disabled; edges are built only from upstream terminal-to-WNET candidate assignments."
+  ]
+}

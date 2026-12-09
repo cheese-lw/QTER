@@ -1,0 +1,1284 @@
+{
+  "image_id": "train__d1_electrical_185_png.rf.d4502bfc4e40f98f53b4c80f0eb1e3bd",
+  "source_frontend": "candidate_structure_tables",
+  "topology_mode": "candidate",
+  "nodes": [
+    {
+      "node_id": "WNET_0001",
+      "display_name": "WNET_0001",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        204,
+        1,
+        226,
+        22
+      ],
+      "center": [
+        219,
+        15
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0002",
+      "bridge_group_members": [
+        "WNET_0001",
+        "WNET_0002",
+        "WNET_0009",
+        "WNET_0010",
+        "WNET_0014",
+        "WNET_0016"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0001",
+        "BECAND_0002",
+        "BECAND_0003",
+        "BECAND_0004"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.47,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0002",
+      "display_name": "WNET_0002",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        163,
+        40,
+        212,
+        40
+      ],
+      "center": [
+        188,
+        40
+      ],
+      "degree": 2,
+      "connected_component_ids": [
+        "YOLO_0002",
+        "YOLO_0006"
+      ],
+      "connected_edge_ids": [
+        "E0002",
+        "E0009"
+      ],
+      "bridge_group_id": "BRIDGE_0002",
+      "bridge_group_members": [
+        "WNET_0001",
+        "WNET_0002",
+        "WNET_0009",
+        "WNET_0010",
+        "WNET_0014",
+        "WNET_0016"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0001",
+        "BECAND_0007",
+        "BECAND_0008",
+        "BECAND_0009"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.515,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0003",
+      "display_name": "WNET_0003",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        80,
+        39,
+        119,
+        141
+      ],
+      "center": [
+        93,
+        90
+      ],
+      "degree": 2,
+      "connected_component_ids": [
+        "YOLO_0002",
+        "YOLO_0003"
+      ],
+      "connected_edge_ids": [
+        "E0003",
+        "E0004"
+      ],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0011",
+        "BECAND_0012"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.825,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "junction_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0004",
+      "display_name": "WNET_0004",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        165,
+        142,
+        213,
+        142
+      ],
+      "center": [
+        189,
+        142
+      ],
+      "degree": 2,
+      "connected_component_ids": [
+        "YOLO_0003",
+        "YOLO_0005"
+      ],
+      "connected_edge_ids": [
+        "E0005",
+        "E0007"
+      ],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0014",
+        "BECAND_0015",
+        "BECAND_0016",
+        "BECAND_0017",
+        "BECAND_0018",
+        "BECAND_0019",
+        "BECAND_0020",
+        "BECAND_0021"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.515,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0005",
+      "display_name": "WNET_0005",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        261,
+        40,
+        298,
+        147
+      ],
+      "center": [
+        283,
+        92
+      ],
+      "degree": 2,
+      "connected_component_ids": [
+        "YOLO_0005",
+        "YOLO_0006"
+      ],
+      "connected_edge_ids": [
+        "E0008",
+        "E0010"
+      ],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0022",
+        "BECAND_0023",
+        "BECAND_0024",
+        "BECAND_0025"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.825,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "junction_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0006",
+      "display_name": "WNET_0006",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        14,
+        90,
+        137,
+        281
+      ],
+      "center": [
+        46,
+        185
+      ],
+      "degree": 1,
+      "connected_component_ids": [
+        "YOLO_0004"
+      ],
+      "connected_edge_ids": [
+        "E0006"
+      ],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0014"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.665,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "junction_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "node_degree_1"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0007",
+      "display_name": "WNET_0007",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        233,
+        90,
+        362,
+        281
+      ],
+      "center": [
+        327,
+        184
+      ],
+      "degree": 1,
+      "connected_component_ids": [
+        "YOLO_0001"
+      ],
+      "connected_edge_ids": [
+        "E0001"
+      ],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0015"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.665,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "junction_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "node_degree_1"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0008",
+      "display_name": "WNET_0008",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        122,
+        103,
+        122,
+        125
+      ],
+      "center": [
+        122,
+        114
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0011",
+        "BECAND_0016",
+        "BECAND_0026"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0009",
+      "display_name": "WNET_0009",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        142,
+        1,
+        142,
+        22
+      ],
+      "center": [
+        142,
+        12
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0002",
+      "bridge_group_members": [
+        "WNET_0001",
+        "WNET_0002",
+        "WNET_0009",
+        "WNET_0010",
+        "WNET_0014",
+        "WNET_0016"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0007",
+        "BECAND_0027"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0010",
+      "display_name": "WNET_0010",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        156,
+        4,
+        156,
+        22
+      ],
+      "center": [
+        156,
+        13
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0002",
+      "bridge_group_members": [
+        "WNET_0001",
+        "WNET_0002",
+        "WNET_0009",
+        "WNET_0010",
+        "WNET_0014",
+        "WNET_0016"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0002",
+        "BECAND_0008",
+        "BECAND_0027"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0011",
+      "display_name": "WNET_0011",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        154,
+        103,
+        154,
+        125
+      ],
+      "center": [
+        154,
+        114
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0012",
+        "BECAND_0017",
+        "BECAND_0026"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0012",
+      "display_name": "WNET_0012",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        178,
+        250,
+        190,
+        302
+      ],
+      "center": [
+        183,
+        268
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "",
+      "bridge_group_members": [],
+      "bridge_edge_ids": [],
+      "is_bridge_net": false,
+      "confidence": 0.5,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "junction_support"
+      ],
+      "warning": [
+        "node_degree_1"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0013",
+      "display_name": "WNET_0013",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        218,
+        106,
+        218,
+        129
+      ],
+      "center": [
+        218,
+        118
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0018",
+        "BECAND_0022",
+        "BECAND_0028",
+        "BECAND_0029",
+        "BECAND_0030"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0014",
+      "display_name": "WNET_0014",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        244,
+        0,
+        244,
+        24
+      ],
+      "center": [
+        244,
+        12
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0002",
+      "bridge_group_members": [
+        "WNET_0001",
+        "WNET_0002",
+        "WNET_0009",
+        "WNET_0010",
+        "WNET_0014",
+        "WNET_0016"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0003",
+        "BECAND_0009",
+        "BECAND_0031"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0015",
+      "display_name": "WNET_0015",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        241,
+        106,
+        241,
+        129
+      ],
+      "center": [
+        241,
+        118
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0019",
+        "BECAND_0023",
+        "BECAND_0028",
+        "BECAND_0032",
+        "BECAND_0033"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0016",
+      "display_name": "WNET_0016",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        257,
+        0,
+        257,
+        19
+      ],
+      "center": [
+        257,
+        10
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0002",
+      "bridge_group_members": [
+        "WNET_0001",
+        "WNET_0002",
+        "WNET_0009",
+        "WNET_0010",
+        "WNET_0014",
+        "WNET_0016"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0004",
+        "BECAND_0031"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0017",
+      "display_name": "WNET_0017",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        257,
+        106,
+        257,
+        129
+      ],
+      "center": [
+        257,
+        118
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0020",
+        "BECAND_0024",
+        "BECAND_0029",
+        "BECAND_0032",
+        "BECAND_0034"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "WNET_0018",
+      "display_name": "WNET_0018",
+      "node_type": "wire_net",
+      "node_role": "connective_node",
+      "is_connective_node": true,
+      "bbox": [
+        268,
+        107,
+        268,
+        128
+      ],
+      "center": [
+        268,
+        118
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "bridge_group_id": "BRIDGE_0001",
+      "bridge_group_members": [
+        "WNET_0003",
+        "WNET_0004",
+        "WNET_0005",
+        "WNET_0006",
+        "WNET_0007",
+        "WNET_0008",
+        "WNET_0011",
+        "WNET_0013",
+        "WNET_0015",
+        "WNET_0017",
+        "WNET_0018"
+      ],
+      "bridge_edge_ids": [
+        "BECAND_0021",
+        "BECAND_0025",
+        "BECAND_0030",
+        "BECAND_0033",
+        "BECAND_0034"
+      ],
+      "is_bridge_net": true,
+      "confidence": 0.355,
+      "evidence": [
+        "opencv_hough_fallback",
+        "netlistify_build_connection_v2_adapted",
+        "hough_line_support",
+        "candidate_bridge_support"
+      ],
+      "warning": [
+        "single_line_wnet",
+        "node_degree_1",
+        "no_junction_support"
+      ],
+      "source": "edge_candidates.wire_net_candidates"
+    },
+    {
+      "node_id": "NCAND_0001",
+      "display_name": "NCAND_0001",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        74,
+        34,
+        86,
+        46
+      ],
+      "center": [
+        80,
+        40
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0002",
+      "display_name": "NCAND_0002",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        288,
+        34,
+        300,
+        46
+      ],
+      "center": [
+        294,
+        40
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0003",
+      "display_name": "NCAND_0003",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        8,
+        84,
+        20,
+        96
+      ],
+      "center": [
+        14,
+        90
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0004",
+      "display_name": "NCAND_0004",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        74,
+        84,
+        86,
+        96
+      ],
+      "center": [
+        80,
+        90
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0005",
+      "display_name": "NCAND_0005",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        288,
+        84,
+        300,
+        96
+      ],
+      "center": [
+        294,
+        90
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0006",
+      "display_name": "NCAND_0006",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        352,
+        84,
+        364,
+        96
+      ],
+      "center": [
+        358,
+        90
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0007",
+      "display_name": "NCAND_0007",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        74,
+        136,
+        86,
+        148
+      ],
+      "center": [
+        80,
+        142
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0008",
+      "display_name": "NCAND_0008",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        288,
+        136,
+        300,
+        148
+      ],
+      "center": [
+        294,
+        142
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0009",
+      "display_name": "NCAND_0009",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        8,
+        272,
+        20,
+        284
+      ],
+      "center": [
+        14,
+        278
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0010",
+      "display_name": "NCAND_0010",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        352,
+        272,
+        364,
+        284
+      ],
+      "center": [
+        358,
+        278
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    },
+    {
+      "node_id": "NCAND_0011",
+      "display_name": "NCAND_0011",
+      "node_type": "junction_candidate",
+      "node_role": "visual_support_point",
+      "is_connective_node": false,
+      "bbox": [
+        176,
+        257,
+        188,
+        269
+      ],
+      "center": [
+        182,
+        263
+      ],
+      "degree": 0,
+      "connected_component_ids": [],
+      "connected_edge_ids": [],
+      "is_support_only": true,
+      "confidence": 0.82,
+      "evidence": [
+        "enhancement_metadata.point_candidates"
+      ],
+      "warning": [],
+      "source": "enhancement_metadata.point_candidates"
+    }
+  ],
+  "summary": {
+    "num_components": 6,
+    "num_nodes": 29,
+    "num_edges": 10,
+    "num_texts": 0,
+    "num_connective_nodes": 18,
+    "num_visual_points": 11,
+    "num_edges_before_merge": 10,
+    "num_edges_after_merge": 10,
+    "num_duplicate_edges_merged": 0,
+    "num_terminal_edges_pruned": 0,
+    "num_terminal_fallback_edges_added": 0,
+    "bad_edge_refs": 0,
+    "table_status_counts": {
+      "components_candidate": 6,
+      "components_formal": 0,
+      "texts_candidate": 0
+    },
+    "reliability_counts": {
+      "wnet_high_confidence": 2,
+      "wnet_low_confidence": 16,
+      "wnet_with_warning": 16,
+      "edge_high_confidence": 4,
+      "edge_low_confidence": 6,
+      "edge_with_warning": 6
+    },
+    "source_frontend": "candidate_structure_tables",
+    "topology_mode": "candidate",
+    "candidate_net_bridge_edge_count": 30,
+    "raw_size": {
+      "width": 384,
+      "height": 315
+    }
+  },
+  "warnings": [
+    "YOLO detections are visual candidates until terminal assignment and graph tracing validate formal topology.",
+    "Orientation-sensitive terminal templates require a Netlistify-style 8-class orientation model.",
+    "These are visual hints from enhancement metadata, not formal nodes or edges.",
+    "Downstream edge builders must mark any graph built from these hints as candidate_edges.",
+    "Candidate edges are visual hypotheses only and must not be treated as formal edges.",
+    "Wire candidates currently come from OpenCV/Hough enhancement fallback; grouping and pin assignment use project-local Netlistify adaptations.",
+    "Formal edges.json remains authoritative for topology checks.",
+    "structure_tables terminal-distance fallback is disabled; edges are built only from upstream terminal-to-WNET candidate assignments."
+  ]
+}

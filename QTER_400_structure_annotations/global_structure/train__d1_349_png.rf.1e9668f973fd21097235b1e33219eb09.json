@@ -1,0 +1,75 @@
+{
+  "image_id": "train__d1_349_png.rf.1e9668f973fd21097235b1e33219eb09",
+  "image_path": "train__d1_349_png.rf.1e9668f973fd21097235b1e33219eb09.jpg",
+  "components_file": "train__d1_349_png.rf.1e9668f973fd21097235b1e33219eb09.json",
+  "nodes_file": "train__d1_349_png.rf.1e9668f973fd21097235b1e33219eb09.json",
+  "edges_file": "train__d1_349_png.rf.1e9668f973fd21097235b1e33219eb09.json",
+  "texts_file": "train__d1_349_png.rf.1e9668f973fd21097235b1e33219eb09.json",
+  "topology_mode": "human_corrected_terminal_wnet_graph",
+  "candidate_net_bridge_edges": [
+    {
+      "candidate_bridge_id": "BECAND_0002",
+      "source_id": "WNET_0002",
+      "target_id": "WNET_0007",
+      "relation_type": "candidate_net_bridge",
+      "evidence_source": "rf_ladder_gap_bridge",
+      "horizontal_gap": 0.0,
+      "vertical_gap": 0.0,
+      "confidence": 0.55,
+      "is_formal_edge": false,
+      "warning": "Heuristic bridge between nearby candidate wire nets; use only as uncertain visual evidence."
+    }
+  ],
+  "summary": {
+    "num_components": 3,
+    "num_nodes": 13,
+    "num_edges": 6,
+    "num_texts": 0,
+    "num_connective_nodes": 8,
+    "num_visual_points": 8,
+    "num_edges_before_merge": 6,
+    "num_edges_after_merge": 6,
+    "num_duplicate_edges_merged": 0,
+    "num_terminal_edges_pruned": 0,
+    "num_terminal_fallback_edges_added": 0,
+    "bad_edge_refs": 0,
+    "table_status_counts": {
+      "components_candidate": 3,
+      "components_formal": 0,
+      "texts_candidate": 0
+    },
+    "reliability_counts": {
+      "wnet_high_confidence": 0,
+      "wnet_low_confidence": 8,
+      "wnet_with_warning": 8,
+      "edge_high_confidence": 0,
+      "edge_low_confidence": 6,
+      "edge_with_warning": 6
+    },
+    "source_frontend": "candidate_structure_tables",
+    "topology_mode": "candidate",
+    "candidate_net_bridge_edge_count": 1,
+    "raw_size": {
+      "width": 346,
+      "height": 384
+    },
+    "manual_corrected": true,
+    "manual_correction_count": 1
+  },
+  "warnings": [],
+  "manual_corrections": [
+    {
+      "display_labels": [
+        "N2",
+        "N4"
+      ],
+      "raw_node_ids": [
+        "WNET_0002",
+        "WNET_0004",
+        "WNET_0007",
+        "WNET_0008"
+      ],
+      "canonical_node_id": "WNET_0002"
+    }
+  ]
+}

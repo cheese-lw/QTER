@@ -1,0 +1,345 @@
+{
+  "image_id": "train__d1_electrical_241_png.rf.86e95f810d50b5748bfbb869f68f5e21",
+  "source_frontend": "candidate_structure_tables",
+  "topology_mode": "candidate",
+  "components": [
+    {
+      "comp_id": "YOLO_0001",
+      "display_name": "",
+      "comp_type": "capacitor",
+      "bbox": [
+        190,
+        13,
+        211,
+        46
+      ],
+      "center": [
+        200,
+        30
+      ],
+      "orientation": "",
+      "terminal_count": 2,
+      "visual_terminal_count": 2,
+      "confidence": 0.8571767210960388,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "high_confidence",
+      "status": "candidate",
+      "graph_terminal_count": 2
+    },
+    {
+      "comp_id": "YOLO_0002",
+      "display_name": "",
+      "comp_type": "inductor",
+      "bbox": [
+        138,
+        125,
+        159,
+        171
+      ],
+      "center": [
+        148,
+        148
+      ],
+      "orientation": "",
+      "terminal_count": 2,
+      "visual_terminal_count": 2,
+      "confidence": 0.8446962237358093,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "high_confidence",
+      "status": "candidate",
+      "graph_terminal_count": 2
+    },
+    {
+      "comp_id": "YOLO_0003",
+      "display_name": "",
+      "comp_type": "port",
+      "bbox": [
+        251,
+        190,
+        266,
+        206
+      ],
+      "center": [
+        258,
+        198
+      ],
+      "orientation": "",
+      "terminal_count": 1,
+      "visual_terminal_count": 1,
+      "confidence": 0.7896019816398621,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "high_confidence",
+      "status": "candidate",
+      "graph_terminal_count": 1
+    },
+    {
+      "comp_id": "YOLO_0004",
+      "display_name": "",
+      "comp_type": "resistor",
+      "bbox": [
+        73,
+        20,
+        115,
+        41
+      ],
+      "center": [
+        94,
+        30
+      ],
+      "orientation": "",
+      "terminal_count": 2,
+      "visual_terminal_count": 2,
+      "confidence": 0.49948787689208984,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "candidate",
+      "status": "candidate",
+      "graph_terminal_count": 2
+    },
+    {
+      "comp_id": "YOLO_0005",
+      "display_name": "",
+      "comp_type": "inductor",
+      "bbox": [
+        23,
+        58,
+        44,
+        100
+      ],
+      "center": [
+        34,
+        79
+      ],
+      "orientation": "",
+      "terminal_count": 2,
+      "visual_terminal_count": 2,
+      "confidence": 0.479801744222641,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "candidate",
+      "status": "candidate",
+      "graph_terminal_count": 2
+    },
+    {
+      "comp_id": "YOLO_0006",
+      "display_name": "",
+      "comp_type": "voltage_source",
+      "bbox": [
+        16,
+        125,
+        52,
+        167
+      ],
+      "center": [
+        34,
+        146
+      ],
+      "orientation": "",
+      "terminal_count": 2,
+      "visual_terminal_count": 2,
+      "confidence": 0.47434869408607483,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "candidate",
+      "status": "candidate",
+      "graph_terminal_count": 2
+    },
+    {
+      "comp_id": "YOLO_0007",
+      "display_name": "",
+      "comp_type": "inductor",
+      "bbox": [
+        136,
+        62,
+        158,
+        102
+      ],
+      "center": [
+        147,
+        82
+      ],
+      "orientation": "",
+      "terminal_count": 2,
+      "visual_terminal_count": 2,
+      "confidence": 0.2526053190231323,
+      "evidence_sources": [
+        "rf_yolo_frontend",
+        "yolo_detection"
+      ],
+      "risk_factors": [
+        "component_detection_low_confidence"
+      ],
+      "source": "rf_yolo_frontend",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "low_confidence",
+      "status": "candidate",
+      "graph_terminal_count": 2
+    },
+    {
+      "comp_id": "YOLO_0008",
+      "display_name": "",
+      "comp_type": "port",
+      "bbox": [
+        250,
+        22,
+        265,
+        39
+      ],
+      "center": [
+        258,
+        30
+      ],
+      "orientation": "",
+      "terminal_count": 1,
+      "visual_terminal_count": 1,
+      "confidence": 0.20649899542331696,
+      "evidence_sources": [
+        "rf_yolo_nonpassive_lowconf_recovery",
+        "yolo_detection"
+      ],
+      "risk_factors": [
+        "component_detection_low_confidence"
+      ],
+      "source": "rf_yolo_nonpassive_lowconf_recovery",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "low_confidence",
+      "status": "candidate",
+      "graph_terminal_count": 1
+    },
+    {
+      "comp_id": "YOLO_0009",
+      "display_name": "",
+      "comp_type": "port",
+      "bbox": [
+        263,
+        186,
+        280,
+        205
+      ],
+      "center": [
+        272,
+        196
+      ],
+      "orientation": "",
+      "terminal_count": 1,
+      "visual_terminal_count": 1,
+      "confidence": 0.1065201535820961,
+      "evidence_sources": [
+        "rf_yolo_nonpassive_lowconf_recovery",
+        "yolo_detection"
+      ],
+      "risk_factors": [
+        "component_detection_low_confidence"
+      ],
+      "source": "rf_yolo_nonpassive_lowconf_recovery",
+      "label_quality": "",
+      "label_source_group_id": "",
+      "label_candidate_id": "",
+      "is_spatial_repaired_label": false,
+      "reliability_status": "low_confidence",
+      "status": "candidate",
+      "graph_terminal_count": 1
+    }
+  ],
+  "summary": {
+    "num_components": 9,
+    "num_nodes": 13,
+    "num_edges": 15,
+    "num_texts": 0,
+    "num_connective_nodes": 8,
+    "num_visual_points": 5,
+    "num_edges_before_merge": 15,
+    "num_edges_after_merge": 15,
+    "num_duplicate_edges_merged": 0,
+    "num_terminal_edges_pruned": 0,
+    "num_terminal_fallback_edges_added": 0,
+    "bad_edge_refs": 0,
+    "table_status_counts": {
+      "components_candidate": 9,
+      "components_formal": 0,
+      "texts_candidate": 0
+    },
+    "reliability_counts": {
+      "wnet_high_confidence": 1,
+      "wnet_low_confidence": 7,
+      "wnet_with_warning": 6,
+      "edge_high_confidence": 4,
+      "edge_low_confidence": 11,
+      "edge_with_warning": 11
+    },
+    "source_frontend": "candidate_structure_tables",
+    "topology_mode": "candidate",
+    "candidate_net_bridge_edge_count": 2,
+    "raw_size": {
+      "width": 323,
+      "height": 211
+    }
+  },
+  "warnings": [
+    "YOLO detections are visual candidates until terminal assignment and graph tracing validate formal topology.",
+    "Orientation-sensitive terminal templates require a Netlistify-style 8-class orientation model.",
+    "These are visual hints from enhancement metadata, not formal nodes or edges.",
+    "Downstream edge builders must mark any graph built from these hints as candidate_edges.",
+    "Candidate edges are visual hypotheses only and must not be treated as formal edges.",
+    "Wire candidates currently come from OpenCV/Hough enhancement fallback; grouping and pin assignment use project-local Netlistify adaptations.",
+    "Formal edges.json remains authoritative for topology checks.",
+    "structure_tables terminal-distance fallback is disabled; edges are built only from upstream terminal-to-WNET candidate assignments."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "image_id": "train__d1_autockt_-5_png.rf.f26be4c75564be0baf89f068d848252c",
+  "source_frontend": "candidate_structure_tables",
+  "topology_mode": "candidate",
+  "texts": [],
+  "summary": {
+    "num_components": 7,
+    "num_nodes": 19,
+    "num_edges": 14,
+    "num_texts": 0,
+    "num_connective_nodes": 9,
+    "num_visual_points": 10,
+    "num_edges_before_merge": 14,
+    "num_edges_after_merge": 14,
+    "num_duplicate_edges_merged": 0,
+    "num_terminal_edges_pruned": 0,
+    "num_terminal_fallback_edges_added": 0,
+    "bad_edge_refs": 0,
+    "table_status_counts": {
+      "components_candidate": 7,
+      "components_formal": 0,
+      "texts_candidate": 0
+    },
+    "reliability_counts": {
+      "wnet_high_confidence": 3,
+      "wnet_low_confidence": 6,
+      "wnet_with_warning": 3,
+      "edge_high_confidence": 9,
+      "edge_low_confidence": 5,
+      "edge_with_warning": 5
+    },
+    "source_frontend": "candidate_structure_tables",
+    "topology_mode": "candidate",
+    "candidate_net_bridge_edge_count": 4,
+    "raw_size": {
+      "width": 384,
+      "height": 260
+    }
+  },
+  "warnings": [
+    "YOLO detections are visual candidates until terminal assignment and graph tracing validate formal topology.",
+    "Orientation-sensitive terminal templates require a Netlistify-style 8-class orientation model.",
+    "These are visual hints from enhancement metadata, not formal nodes or edges.",
+    "Downstream edge builders must mark any graph built from these hints as candidate_edges.",
+    "Candidate edges are visual hypotheses only and must not be treated as formal edges.",
+    "Wire candidates currently come from OpenCV/Hough enhancement fallback; grouping and pin assignment use project-local Netlistify adaptations.",
+    "Formal edges.json remains authoritative for topology checks.",
+    "structure_tables terminal-distance fallback is disabled; edges are built only from upstream terminal-to-WNET candidate assignments."
+  ]
+}
